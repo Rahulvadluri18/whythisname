@@ -5,14 +5,25 @@ This folder contains C, Lex, and Yacc programs split out from `all.md`.
 ## Contents
 
 CN (Computer Networks)
-- bit_stuffing.c — Bit stuffing/unstuffing
-- byte_stuffing.c — Byte stuffing/destuffing with FLAG/ESC
-- hamming.c — Hamming distance for 4/8-bit strings
-- minham.c — Minimum Hamming distance among 8 codewords
-- checksum.c — Internet-style checksum (4-bit fold for demo)
-- crc.c — CRC generation/check
-- dvr.c — Distance Vector Routing
-- lsr.c — Link State Routing (Dijkstra)
+Original C sources:
+ - bit_stuffing.c — Bit stuffing/unstuffing
+ - byte_stuffing.c — Byte stuffing/destuffing with FLAG/ESC
+ - hamming.c — Hamming distance for 4/8-bit strings
+ - minham.c — Minimum Hamming distance among 8 codewords
+ - checksum.c — Internet-style checksum (4-bit fold for demo)
+ - crc.c — CRC generation/check
+ - dvr.c — Distance Vector Routing
+ - lsr.c — Link State Routing (Dijkstra)
+
+Converted C++ versions (same logic, use std::string / std::vector):
+ - bit_stuffing.cpp
+ - byte_stuffing.cpp
+ - hamming.cpp
+ - minham.cpp
+ - checksum.cpp
+ - crc.cpp
+ - dvr.cpp
+ - lsr.cpp
 
 CD (Compiler Design)
 - lexical_analyzer.c — Simple token classifier
@@ -49,6 +60,16 @@ gcc three_address.c -o three_address.exe; .\three_address.exe
 gcc machine_code.c -o machine_code.exe; .\machine_code.exe
 
 gcc first_follow.c -o first_follow.exe; .\first_follow.exe
+
+# Compile C++ versions
+g++ bit_stuffing.cpp -o bit_stuffing_cpp.exe; .\bit_stuffing_cpp.exe
+g++ byte_stuffing.cpp -o byte_stuffing_cpp.exe; .\byte_stuffing_cpp.exe
+g++ hamming.cpp -o hamming_cpp.exe; .\hamming_cpp.exe
+g++ minham.cpp -o minham_cpp.exe; .\minham_cpp.exe
+g++ checksum.cpp -o checksum_cpp.exe; .\checksum_cpp.exe
+g++ crc.cpp -o crc_cpp.exe; .\crc_cpp.exe
+g++ dvr.cpp -o dvr_cpp.exe; .\dvr_cpp.exe
+g++ lsr.cpp -o lsr_cpp.exe; .\lsr_cpp.exe
 ```
 
 ### Build Lex/Yacc programs (Flex/Bison)
