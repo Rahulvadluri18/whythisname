@@ -7,7 +7,7 @@ int hamming_dist(const char *b1,const char *b2){
     int l2=strlen(b2);
     int i;
     if(l1!=l2){
-        printf("Error:Binary strings must be of same length");
+        printf("Error:Binary strings must be of same length\n");
         return -1;
     }
     for(i=0;i<l1;i++){
@@ -35,12 +35,12 @@ int main(){
     scanf("%8s",b2);
     int l1=strlen(b1);
     int l2=strlen(b2);
-    if(!((l1==4||l2==8) && l1==l2)){
+    if(!((l1==4 || l1==8) && l1==l2)){
         printf("Error:strings must be both 4 or both 8 bits long\n");
         return 1;
     }
     if(!isBinary(b1)||!isBinary(b2)){
-        printf("Error:strings must be binary");
+        printf("Error:strings must be binary\n");
         return 1;
     }
     int dist=hamming_dist(b1,b2);
